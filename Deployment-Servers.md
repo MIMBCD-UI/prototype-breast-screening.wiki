@@ -4,6 +4,8 @@
     <th colspan="2">Server</th>
     <th colspan="2">Hostname</th>
     <th colspan="2">Port</th>
+    <th rowspan="2">Listen</th>
+    <th colspan="2">Path</th>
   </tr>
   <tr>
     <td>DICOM</td>
@@ -12,6 +14,8 @@
     <td>Main</td>
     <td>DICOM</td>
     <td>Main</td>
+    <td>DICOM</td>
+    <td>MAIN</td>
   </tr>
   <tr>
     <td>local</td>
@@ -21,6 +25,9 @@
     <td>localhost</td>
     <td>8042</td>
     <td>8080</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
   </tr>
   <tr>
     <td>dev</td>
@@ -30,6 +37,9 @@
     <td>10.0.1.23</td>
     <td>8044</td>
     <td>8084</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
   </tr>
   <tr>
     <td>internal</td>
@@ -39,6 +49,9 @@
     <td>10.0.2.72</td>
     <td>8042</td>
     <td>8082</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
   </tr>
   <tr>
     <td>integration</td>
@@ -46,11 +59,17 @@
     <td>cromo</td>
     <td>10.0.2.72</td>
     <td>10.0.1.23</td>
-    <td>82</td>
+    <td>8043</td>
     <td>8081</td>
+    <td>82</td>
+    <td>/dicom-server/</td>
+    <td>/main/</td>
   </tr>
   <tr>
     <td>stage</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
     <td>NA</td>
     <td>NA</td>
     <td>NA</td>
@@ -66,9 +85,15 @@
     <td>NA</td>
     <td>NA</td>
     <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
   </tr>
   <tr>
     <td>prod</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
     <td>NA</td>
     <td>NA</td>
     <td>NA</td>
