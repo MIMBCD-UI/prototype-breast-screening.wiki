@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <th rowspan="2">Environment</th>
+    <th rowspan="2">Env</th>
     <th colspan="2">Server</th>
     <th colspan="2">Hostname</th>
     <th colspan="2">Port</th>
