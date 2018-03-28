@@ -35,7 +35,7 @@
     <td>NA</td>
   </tr>
   <tr>
-    <td>internal</td>
+    <td>inter.</td>
     <td>companhia</td>
     <td>companhia</td>
     <td>10.0.2.72</td>
@@ -45,7 +45,7 @@
     <td>NA</td>
   </tr>
   <tr>
-    <td>integration</td>
+    <td>integ.</td>
     <td>companhia</td>
     <td>cromo</td>
     <td>10.0.2.72</td>
