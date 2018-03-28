@@ -1,3 +1,86 @@
+<table>
+  <tr>
+    <th rowspan="2">Environment</th>
+    <th colspan="2">Server</th>
+    <th colspan="2">Hostname</th>
+    <th colspan="2">Port</th>
+  </tr>
+  <tr>
+    <td>DICOM</td>
+    <td>Main</td>
+    <td>DICOM</td>
+    <td>Main</td>
+    <td>DICOM</td>
+    <td>Main</td>
+  </tr>
+  <tr>
+    <td>local</td>
+    <td>local</td>
+    <td>local</td>
+    <td>localhost</td>
+    <td>localhost</td>
+    <td>8042</td>
+    <td>8080</td>
+  </tr>
+  <tr>
+    <td>dev</td>
+    <td>cromo</td>
+    <td>cromo</td>
+    <td>10.0.1.23</td>
+    <td>10.0.1.23</td>
+    <td>8044</td>
+    <td>8084</td>
+  </tr>
+  <tr>
+    <td>internal</td>
+    <td>companhia</td>
+    <td>companhia</td>
+    <td>10.0.2.72</td>
+    <td>10.0.2.72</td>
+    <td>8042</td>
+    <td>8082</td>
+  </tr>
+  <tr>
+    <td>integration</td>
+    <td>companhia</td>
+    <td>cromo</td>
+    <td>10.0.2.72</td>
+    <td>10.0.1.23</td>
+    <td>82</td>
+    <td>8081</td>
+  </tr>
+  <tr>
+    <td>stage</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+  </tr>
+  <tr>
+    <td>test</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+  </tr>
+  <tr>
+    <td>prod</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+    <td>NA</td>
+  </tr>
+</table>
+
+
+
+
 Our **Deployment Servers** infrastructure is a collection of configured clusters, servers, and middleware that collaborate to provide hosting of our several modules, testing and production scenes. Deployment servers vary significantly, but, broadly, the tiers are bookended by starting at local (`local`), development (`dev`), internal (`internal`) or integration (`integration`) and ending at stage (`stage`), test (`test`) or production (`prod`). A common 4-tier architecture is: (i) development; (ii) testing; (iii) staging; or (iv) production. However, we are using a more extended architecture from the common deploy architecture. Further information regarding our several [Deployment Environments](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Deployment-Environments) is detailed.
 
 <img src="https://blog.erguotou.me/images/ci/flow.png">
