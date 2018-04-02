@@ -68,30 +68,30 @@ If we wait until all things have been completed before we deliver them to the ne
   </tr>
   <tr>
     <td>stage</td>
-    <td>NA</td>
-    <td>NA</td>
-    <td>NA</td>
-    <td>NA</td>
+    <td>cromo</td>
+    <td>cromo</td>
+    <td>10.0.1.23</td>
+    <td>10.0.1.23</td>
     <td>NA</td>
     <td>NA</td>
     <td>NA</td>
   </tr>
   <tr>
     <td>test</td>
-    <td>NA</td>
-    <td>NA</td>
-    <td>NA</td>
-    <td>NA</td>
+    <td>cromo</td>
+    <td>cromo</td>
+    <td>10.0.1.23</td>
+    <td>10.0.1.23</td>
     <td>NA</td>
     <td>NA</td>
     <td>NA</td>
   </tr>
   <tr>
     <td>prod</td>
-    <td>NA</td>
-    <td>NA</td>
-    <td>NA</td>
-    <td>NA</td>
+    <td>cromo</td>
+    <td>cromo</td>
+    <td>10.0.1.23</td>
+    <td>10.0.1.23</td>
     <td>NA</td>
     <td>NA</td>
     <td>NA</td>
