@@ -54,7 +54,7 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>10.0.1.23</td>
     <td>8046</td>
     <td>8084</td>
-    <td>82</td>
+    <td>86</td>
   </tr>
   <tr>
     <td>inter.</td>
@@ -84,7 +84,7 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>10.0.1.23</td>
     <td>8044</td>
     <td>8082</td>
-    <td>82</td>
+    <td>84</td>
   </tr>
   <tr>
     <td>test</td>
@@ -94,6 +94,6 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>10.0.1.23</td>
     <td>8043</td>
     <td>8081</td>
-    <td>82</td>
+    <td>83</td>
   </tr>
 </table>
