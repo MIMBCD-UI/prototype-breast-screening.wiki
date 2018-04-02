@@ -32,8 +32,8 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>local</td>
     <td>localhost</td>
     <td>localhost</td>
-    <td>8042</td>
-    <td>8080</td>
+    <td>8048</td>
+    <td>8086</td>
     <td>NA</td>
   </tr>
   <tr>
@@ -42,8 +42,8 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>cromo</td>
     <td>10.0.1.23</td>
     <td>10.0.1.23</td>
-    <td>8044</td>
-    <td>8084</td>
+    <td>8045</td>
+    <td>8083</td>
     <td>NA</td>
   </tr>
   <tr>
@@ -52,8 +52,8 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>cromo</td>
     <td>10.0.2.72</td>
     <td>10.0.1.23</td>
-    <td>8043</td>
-    <td>8081</td>
+    <td>8046</td>
+    <td>8084</td>
     <td>82</td>
   </tr>
   <tr>
@@ -62,8 +62,8 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>companhia</td>
     <td>10.0.2.72</td>
     <td>10.0.2.72</td>
-    <td>8042</td>
-    <td>8082</td>
+    <td>8047</td>
+    <td>8085</td>
     <td>NA</td>
   </tr>
   <tr>
@@ -82,8 +82,8 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>cromo</td>
     <td>10.0.1.23</td>
     <td>10.0.1.23</td>
-    <td>NA</td>
-    <td>NA</td>
+    <td>8044</td>
+    <td>8082</td>
     <td>82</td>
   </tr>
   <tr>
@@ -92,8 +92,8 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>cromo</td>
     <td>10.0.1.23</td>
     <td>10.0.1.23</td>
-    <td>NA</td>
-    <td>NA</td>
+    <td>8043</td>
+    <td>8081</td>
     <td>82</td>
   </tr>
 </table>
