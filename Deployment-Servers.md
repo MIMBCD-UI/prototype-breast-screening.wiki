@@ -67,6 +67,16 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>NA</td>
   </tr>
   <tr>
+    <td>prod</td>
+    <td>cromo</td>
+    <td>cromo</td>
+    <td>10.0.1.23</td>
+    <td>10.0.1.23</td>
+    <td>8042</td>
+    <td>8080</td>
+    <td>82</td>
+  </tr>
+  <tr>
     <td>stage</td>
     <td>cromo</td>
     <td>cromo</td>
@@ -74,7 +84,7 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>10.0.1.23</td>
     <td>NA</td>
     <td>NA</td>
-    <td>NA</td>
+    <td>82</td>
   </tr>
   <tr>
     <td>test</td>
@@ -84,16 +94,6 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>10.0.1.23</td>
     <td>NA</td>
     <td>NA</td>
-    <td>NA</td>
-  </tr>
-  <tr>
-    <td>prod</td>
-    <td>cromo</td>
-    <td>cromo</td>
-    <td>10.0.1.23</td>
-    <td>10.0.1.23</td>
-    <td>NA</td>
-    <td>NA</td>
-    <td>NA</td>
+    <td>82</td>
   </tr>
 </table>
