@@ -16,7 +16,7 @@ If we wait until all things have been completed before we deliver them to the ne
     <th colspan="2">Server</th>
     <th colspan="2">Hostname</th>
     <th colspan="2">Port</th>
-    <th rowspan="2">Listen</th>
+    <th rowspan="2">From</th>
   </tr>
   <tr>
     <td>DICOM</td>
@@ -34,7 +34,7 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>localhost</td>
     <td>8048</td>
     <td>8086</td>
-    <td>NA</td>
+    <td>8148</td>
   </tr>
   <tr>
     <td>dev</td>
@@ -44,7 +44,7 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>10.0.1.23</td>
     <td>8045</td>
     <td>8083</td>
-    <td>NA</td>
+    <td>8145</td>
   </tr>
   <tr>
     <td>inter.</td>
@@ -54,7 +54,7 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>10.0.2.72</td>
     <td>8047</td>
     <td>8085</td>
-    <td>NA</td>
+    <td>8147</td>
   </tr>
   <tr>
     <td>integ.</td>
@@ -64,7 +64,7 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>10.0.1.23</td>
     <td>8046</td>
     <td>8084</td>
-    <td>86</td>
+    <td>8146</td>
   </tr>
   <tr>
     <td>stage</td>
@@ -74,7 +74,7 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>10.0.1.23</td>
     <td>8044</td>
     <td>8082</td>
-    <td>84</td>
+    <td>8144</td>
   </tr>
   <tr>
     <td>test</td>
@@ -84,7 +84,7 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>10.0.1.23</td>
     <td>8043</td>
     <td>8081</td>
-    <td>83</td>
+    <td>8143</td>
   </tr>
   <tr>
     <td>prod</td>
@@ -94,6 +94,6 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>10.0.1.23</td>
     <td>8042</td>
     <td>8080</td>
-    <td>82</td>
+    <td>8142</td>
   </tr>
 </table>
