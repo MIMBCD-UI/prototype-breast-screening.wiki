@@ -47,16 +47,6 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>NA</td>
   </tr>
   <tr>
-    <td>integ.</td>
-    <td>companhia</td>
-    <td>cromo</td>
-    <td>10.0.2.72</td>
-    <td>10.0.1.23</td>
-    <td>8046</td>
-    <td>8084</td>
-    <td>86</td>
-  </tr>
-  <tr>
     <td>inter.</td>
     <td>companhia</td>
     <td>companhia</td>
@@ -67,14 +57,14 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>NA</td>
   </tr>
   <tr>
-    <td>prod</td>
+    <td>integ.</td>
+    <td>companhia</td>
     <td>cromo</td>
-    <td>cromo</td>
+    <td>10.0.2.72</td>
     <td>10.0.1.23</td>
-    <td>10.0.1.23</td>
-    <td>8042</td>
-    <td>8080</td>
-    <td>82</td>
+    <td>8046</td>
+    <td>8084</td>
+    <td>86</td>
   </tr>
   <tr>
     <td>stage</td>
@@ -95,5 +85,15 @@ If we wait until all things have been completed before we deliver them to the ne
     <td>8043</td>
     <td>8081</td>
     <td>83</td>
+  </tr>
+  <tr>
+    <td>prod</td>
+    <td>cromo</td>
+    <td>cromo</td>
+    <td>10.0.1.23</td>
+    <td>10.0.1.23</td>
+    <td>8042</td>
+    <td>8080</td>
+    <td>82</td>
   </tr>
 </table>
