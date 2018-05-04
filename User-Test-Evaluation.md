@@ -31,3 +31,5 @@ List of User Test Evaluations resources:
 - [User Results Spreadsheet](https://docs.google.com/spreadsheets/d/1CoPLONnINdBWryGs7SBRuPZA-DnQ0t_yzx3u8ym0UoI/edit?usp=sharing)
 
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_4)
+
+- [Radiology Room Workflow Report](https://github.com/MIMBCD-UI/research-reports/tree/master/hospital-meetings/report_5)
