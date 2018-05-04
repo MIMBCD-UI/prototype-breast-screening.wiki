@@ -24,6 +24,10 @@ List of User Test Evaluations resources:
 
 ## Test 4: Single-Modality vs Multi-Modality
 
-[Image Source](https://www.lucidchart.com/invitations/accept/2f648ad6-5dcf-4f66-b4b2-b417a7ef4d85) (View)
+- [Single-Modality vs Multi-Modality Image Source](https://www.lucidchart.com/invitations/accept/2f648ad6-5dcf-4f66-b4b2-b417a7ef4d85) (View)
 
-![Single-Modality vs Multi-Modality](https://github.com/MIMBCD-UI/prototype-breast-screening/blob/master/assets/single_vs_multi_modalities.png?raw=true)
+- [User Test Analysis (UTA)](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/Ek_ljuXJKxhAu8CJu2dYLFABx4cMqzmiuwRAMxp073q4Og?e=kRFUaX)
+
+- [User Results Spreadsheet](https://docs.google.com/spreadsheets/d/1CoPLONnINdBWryGs7SBRuPZA-DnQ0t_yzx3u8ym0UoI/edit?usp=sharing)
+
+- [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_4)
