@@ -41,3 +41,5 @@ List of User Test Evaluations resources:
 - [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality)
 
 - [New Classifier System Report](https://github.com/mida-project/meeting-reports/tree/master/advisorship/report_2)
+
+- [Demographic Questionnaires](https://docs.google.com/forms/d/1cGmaCGZjeLJhUl_My2wxJ7gcpm7vQRxYhds6Ys0NoSc/edit?usp=sharing) (Edit)
