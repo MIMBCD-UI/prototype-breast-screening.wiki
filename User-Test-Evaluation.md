@@ -34,7 +34,7 @@ List of User Test Evaluations resources:
 
 - [Radiology Room Workflow Report](https://github.com/MIMBCD-UI/research-reports/tree/master/hospital-meetings/report_5)
 
-- [BIRADS Survey](https://github.com/MIMBCD-UI/survey-birads/tree/master/samples/test_4)
+- [BIRADS Survey](https://github.com/MIMBCD-UI/survey-birads/tree/master/samples/test_4) ([ResearchGate](https://www.researchgate.net/publication/325154275_In_Breast_Cancer_Diagnosis_the_BIRADS_Survey_document_is_a_simple_seven-item_breast_severity_scale_This_document_aims_to_measure_the_severity_and_findings_of_the_mammogram_screening_into_well-defined_?showFulltext=1&linkId=5afb0463458515c00b6cb793))
 
 - [Single-Modality Prototype](https://github.com/MIMBCD-UI/prototype-single-modality)
 
