@@ -43,3 +43,5 @@ List of User Test Evaluations resources:
 - [New Classifier System Report](https://github.com/mida-project/meeting-reports/tree/master/advisorship/report_2)
 
 - [Demographic Questionnaires](https://docs.google.com/forms/d/1cGmaCGZjeLJhUl_My2wxJ7gcpm7vQRxYhds6Ys0NoSc/edit?usp=sharing) (Edit)
+
+- [Consent Form 2](https://docs.google.com/document/d/1P11uCoYTTGVjq7T9ON_oicH71a9DwacX46Bca_2noXI/edit?usp=sharing) (View)
