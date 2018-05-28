@@ -1,1 +1,3 @@
 Describing ou Deployment Environments...
+
+https://github.com/MIMBCD-UI/prototype-breast-screening/blob/master/assets/mimbcd-ui_deployment_environemnts.png?raw=true
