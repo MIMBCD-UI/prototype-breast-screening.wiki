@@ -10,4 +10,6 @@ The two main branches are:
 
 - `develop`
 
+The `master` branch at **origin** should be familiar to every Git user. Parallel to the `master` branch, another branch exists called the `develop` branch.
+
 <img src="https://nvie.com/img/main-branches@2x.png">
