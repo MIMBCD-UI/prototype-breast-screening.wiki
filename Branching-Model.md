@@ -1,1 +1,1 @@
-[TODO](http://nvie.com/posts/a-successful-git-branching-model/)
+In this section, we present the development model introducing the [Breast Screening Prototype](https://github.com/MIMBCD-UI/prototype-breast-screening) workflow. At the core, the development model is greatly inspired by existing models out there. We follow the [A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/) by [Vincent Driessen](https://nvie.com/about/) that we acknowledge in this section and work.
