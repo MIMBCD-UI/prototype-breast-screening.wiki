@@ -1,1 +1,13 @@
 In this section, we present the development model introducing the [Breast Screening Prototype](https://github.com/MIMBCD-UI/prototype-breast-screening) workflow. At the core, the development model is greatly inspired by existing models out there. We follow the [A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/) by [Vincent Driessen](https://nvie.com/about/) that we acknowledge in this section and work.
+
+## Main Branches
+
+The central repo holds two main branches with an infinite lifetime. The two branches are as follows regarding the next figure.
+
+The two main branches are:
+
+- `master`
+
+- `develop`
+
+<img src="https://nvie.com/img/main-branches@2x.png">
