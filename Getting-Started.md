@@ -49,7 +49,7 @@ cd dicom-server
 npm run start:<ENVIRONMENT>
 ```
 
-> Where `<ENVIRONMENT>` can be the `start` set of `scripts` from the `[package.json](https://github.com/MIMBCD-UI/dicom-server/blob/master/package.json)` file.
+> Where `<ENVIRONMENT>` can be the `start` set of `scripts` from the [`package.json`](https://github.com/MIMBCD-UI/dicom-server/blob/master/package.json) file.
 
 **OR**
 
