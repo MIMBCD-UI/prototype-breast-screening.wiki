@@ -48,6 +48,8 @@ List of User Test Evaluations resources:
 
 - [Consent Form 2](https://docs.google.com/document/d/1P11uCoYTTGVjq7T9ON_oicH71a9DwacX46Bca_2noXI/edit?usp=sharing) (View)
 
+- [Single-Modality vs Multi-Modality: Both Views & Assistant](https://www.lucidchart.com/invitations/accept/018e27fc-fbf7-4c4b-8411-e11989262c6f) (View)
+
 - [[Kaggle] UTA4: Single-Modality vs Multi-Modality](https://www.kaggle.com/MIMBCD-UI/uta4-sm-vs-mm-sheets)
 
 - [[Kaggle] UTA4: Single-Modality vs Multi-Modality (Nameless)](https://www.kaggle.com/MIMBCD-UI/uta4-sm-vs-mm-sheets-nameless)
