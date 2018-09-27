@@ -1,6 +1,6 @@
 Our **Deployment Servers** infrastructure is a collection of configured clusters, servers, and middleware that collaborate to provide hosting of our several modules, testing and production scenes. Deployment servers vary significantly, but, broadly, the tiers are bookended by starting at local (`local`), development (`dev`), internal (`internal`) or integration (`integration`) and ending at stage (`stage`), test (`test`) or production (`prod`). A common 4-tier architecture is: (i) development; (ii) testing; (iii) staging; or (iv) production. However, we are using a more extended architecture from the common deploy architecture. Further information regarding our several [Deployment Environments](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Deployment-Environments) is detailed.
 
-<img src="https://blog.erguotou.me/images/ci/flow.png">
+<img src="https://github.com/MIMBCD-UI/meta/blob/master/assets/deployment_environments_manager_diagram.png?raw=true">
 
 # Introduction
 
