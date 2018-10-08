@@ -57,3 +57,5 @@ List of User Test Evaluations resources:
 ## Test 4: Assistant
 
 - [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_4_assistant)
+
+- [Assistant Image Source](https://www.lucidchart.com/invitations/accept/571dbe62-4f13-445a-b699-2496fa445ea5) (View)
