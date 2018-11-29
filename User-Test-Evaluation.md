@@ -60,6 +60,6 @@ List of User Test Evaluations resources:
 
 - [Assistant Image Source](https://www.lucidchart.com/invitations/accept/571dbe62-4f13-445a-b699-2496fa445ea5) (View)
 
-## Test 5: Multi-Classifier Protorype
+## Test 5: Multi-Classifier Prototype
 
 - [Interview Screen Recordings](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EhEy53PswVtDpGJlE9W4fxYBQxY-ItXmyrUPSplR2qk1Jw?e=OrlQAb)
