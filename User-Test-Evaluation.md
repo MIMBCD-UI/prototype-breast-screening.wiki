@@ -55,7 +55,7 @@ List of User Test Evaluations resources:
 - [[Kaggle] UTA4: Single-Modality vs Multi-Modality (Nameless)](https://www.kaggle.com/MIMBCD-UI/uta4-sm-vs-mm-sheets-nameless)
 
 - [UTA4 for Single-Modality vs Multi-Modality:
-Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagnosis](https://www.overleaf.com/read/vrqtsrvxjqgg)
+Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagnosis](https://www.overleaf.com/read/vrqtsrvxjqgg) (View)
 
 ## Test 4: Assistant
 
