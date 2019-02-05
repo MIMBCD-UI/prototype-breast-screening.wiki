@@ -6,7 +6,7 @@ Welcome to the [Wiki](https://github.com/MIMBCD-UI/prototype-breast-screening/wi
 
 - [Branching Model](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Branching-Model)
 
-- [User Test Evaluation](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Test-Evaluation)
+- [User Research](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research)
 
 ## Overview
 
