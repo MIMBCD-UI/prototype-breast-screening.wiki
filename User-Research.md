@@ -1,3 +1,31 @@
+# Tracking Users
+
+The focus on the [UX goals](https://www.nngroup.com/articles/ux-goals-analytics), to drive analytics measurement plans, rather than tracking superficial metrics, provide us core goal identification, of a design, to meaningfully measure it. These [UX goals](https://www.nngroup.com/articles/ux-goals-analytics) should remain at the forefront when choosing how to measure the success of a design. Rather than jumping directly to what may be simple to track, these [UX goals](https://www.nngroup.com/articles/ux-goals-analytics) are critical to meaningful measurement. Therefore, we use several *trackers* in our solution and listed below.
+
+List of used *trackers*:
+
+- [Hotjar](https://www.hotjar.com)
+
+- [FullStory](https://www.fullstory.com)
+
+- [Google Analytics](https://analytics.google.com)
+
+- [LogRocket](https://logrocket.com)
+
+- [Mamotomo (Piwik)](https://matomo.org)
+
+- [Heat-Map.co](http://heat-map.co)
+
+### Related Issues
+
+- Hotjar Add Require #68
+
+- New Tracker: Install LogRocket #101
+
+- New Tracker: Install Heat-Map.co #102
+
+- New Tracker: Install Matomo #103
+
 # User Test Evaluations
 
 When reporting results from a user test, we should focus primarily on our findings and recommendations that are differentiated by levels of severity. Including the pertinent information from the test plan and presenting just enough details so that the method is identifiable. By keeping the sections short, we shell use tables to display the metrics and use visual examples to demonstrate problem areas, when possible. The following list is presenting the resources of our [User Test Evaluations](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#user-test-evaluations).
