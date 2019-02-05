@@ -7,7 +7,7 @@
 - [User Test Evaluations](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#user-test-evaluations)
 
 
-# Tracking Users ([Top](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index))
+# Tracking Users [^](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 The focus on the [UX goals](https://www.nngroup.com/articles/ux-goals-analytics), to drive analytics measurement plans, rather than tracking superficial metrics, provide us core goal identification, of a design, to meaningfully measure it. These [UX goals](https://www.nngroup.com/articles/ux-goals-analytics) should remain at the forefront when choosing how to measure the success of a design. Rather than jumping directly to what may be simple to track, these [UX goals](https://www.nngroup.com/articles/ux-goals-analytics) are critical to meaningful measurement. Therefore, we use several *trackers* in our solution and listed below.
 
@@ -25,7 +25,7 @@ List of used *trackers*:
 
 - [Heat-Map.co](http://heat-map.co)
 
-### Related Issues ([Top](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index))
+### Related Issues [^](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [Hotjar Add Require](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/68)
 
@@ -35,7 +35,7 @@ List of used *trackers*:
 
 - [New Tracker: Install Matomo](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/103)
 
-# User Test Evaluations ([Top](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index))
+# User Test Evaluations [^](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 When reporting results from a user test, we should focus primarily on our findings and recommendations that are differentiated by levels of severity. Including the pertinent information from the test plan and presenting just enough details so that the method is identifiable. By keeping the sections short, we shell use tables to display the metrics and use visual examples to demonstrate problem areas, when possible. The following list is presenting the resources of our [User Test Evaluations](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#user-test-evaluations).
 
@@ -43,7 +43,7 @@ When reporting results from a user test, we should focus primarily on our findin
 
 List of User Test Evaluations resources:
 
-## Test 1 (ISS2017) ([Top](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index))
+## Test 1 (ISS2017) [^](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [User Results Spreadsheet](https://docs.google.com/spreadsheets/d/1Bl40HBTDyVWLSAbriMrOC2cjCHujF0nWkzSeqZAOKF4/edit?usp=sharing)
 
@@ -51,13 +51,13 @@ List of User Test Evaluations resources:
 
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-brain)
 
-## Test 2 (Pre-Master Thesis) ([Top](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index))
+## Test 2 (Pre-Master Thesis) [^](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [User Test Analysis (UTA)](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EvtclnVQZPFOpLUiVU3nvmABH4FfUHEDHFln33HbqUdOig?e=I7bZJd)
 
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_2)
 
-## Test 3 (Post-Master Thesis) ([Top](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index))
+## Test 3 (Post-Master Thesis) [^](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [User Test Analysis (UTA)](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EvTuVe-jyClHgNYUvCXJ1YYBUIYAKlFdjOwCDU1X5F71Kw?e=9IC0Dy)
 
@@ -65,7 +65,7 @@ List of User Test Evaluations resources:
 
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_3)
 
-## Test 4: Single-Modality vs Multi-Modality ([Top](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index))
+## Test 4: Single-Modality vs Multi-Modality [^](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [Single-Modality vs Multi-Modality Image Source](https://www.lucidchart.com/invitations/accept/2f648ad6-5dcf-4f66-b4b2-b417a7ef4d85) (View)
 
@@ -100,16 +100,16 @@ List of User Test Evaluations resources:
 - [UTA4 for Single-Modality vs Multi-Modality:
 Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagnosis](https://www.overleaf.com/read/vrqtsrvxjqgg) (View)
 
-## Test 4: Assistant ([Top](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index))
+## Test 4: Assistant [^](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_4_assistant)
 
 - [Assistant Image Source](https://www.lucidchart.com/invitations/accept/571dbe62-4f13-445a-b699-2496fa445ea5) (View)
 
-## Test 5: Multi-Classifier Prototype ([Top](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index))
+## Test 5: Multi-Classifier Prototype [^](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [Interview Screen Recordings](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EhEy53PswVtDpGJlE9W4fxYBQxY-ItXmyrUPSplR2qk1Jw?e=OrlQAb)
 
-## Test 6: First Functional Covariates Classifier ([Top](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index))
+## Test 6: First Functional Covariates Classifier [^](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [Interview Screen Recordings](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EqqC2u5U4XNGoiHmjeR2WvEBASy16wmJsjPd1OVtpGkoew?e=Y5ritR)
