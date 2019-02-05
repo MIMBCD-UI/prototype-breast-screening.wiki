@@ -49,6 +49,8 @@ All we need to do is to feed it with some data by embedding the following tracki
 <!-- End Matomo Code -->
 ```
 
+For some further customization of our tracking code, we can have a look at [JavaScript Tracking Client guide](https://developer.matomo.org/guides/tracking-javascript-guide) that might be helpful for us. Nevertheless, it is recommended for having a look at the [User Guides](https://matomo.org/docs/) and [FAQs](https://matomo.org/faq/) to learn more about all the many features.
+
 ### Related Issues [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [Hotjar Add Require](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/68)
