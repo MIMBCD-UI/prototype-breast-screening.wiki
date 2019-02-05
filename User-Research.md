@@ -1,3 +1,12 @@
+# Index
+
+- [Tracking Users](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#tracking-users)
+
+  - [Related Work](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#related-work)
+
+- [User Test Evaluations](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#user-test-evaluations)
+
+
 # Tracking Users
 
 The focus on the [UX goals](https://www.nngroup.com/articles/ux-goals-analytics), to drive analytics measurement plans, rather than tracking superficial metrics, provide us core goal identification, of a design, to meaningfully measure it. These [UX goals](https://www.nngroup.com/articles/ux-goals-analytics) should remain at the forefront when choosing how to measure the success of a design. Rather than jumping directly to what may be simple to track, these [UX goals](https://www.nngroup.com/articles/ux-goals-analytics) are critical to meaningful measurement. Therefore, we use several *trackers* in our solution and listed below.
