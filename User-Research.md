@@ -2,7 +2,7 @@
 
 - [Tracking Users](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#tracking-users)
 
-  - [Related Work](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#related-work)
+  - [Related Issues](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#related-issues)
 
 - [User Test Evaluations](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#user-test-evaluations)
 
