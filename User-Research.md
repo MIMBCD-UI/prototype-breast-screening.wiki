@@ -18,13 +18,13 @@ List of used *trackers*:
 
 ### Related Issues
 
-- Hotjar Add Require #68
+- [Hotjar Add Require](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/68)
 
-- New Tracker: Install LogRocket #101
+- [New Tracker: Install LogRocket](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/101)
 
-- New Tracker: Install Heat-Map.co #102
+- [New Tracker: Install Heat-Map.co](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/102)
 
-- New Tracker: Install Matomo #103
+- [New Tracker: Install Matomo](https://github.com/MIMBCD-UI/prototype-breast-screening/issues/103)
 
 # User Test Evaluations
 
