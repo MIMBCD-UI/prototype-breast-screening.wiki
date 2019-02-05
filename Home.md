@@ -4,9 +4,9 @@ Welcome to the [Wiki](https://github.com/MIMBCD-UI/prototype-breast-screening/wi
 
 - [Getting Started](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Getting-Started)
 
-- [Project Management](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Project-Management)
-
 - [Demos](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Demos)
+
+- [Project Management](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Project-Management)
 
 - [Deployment](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Deployment)
 
