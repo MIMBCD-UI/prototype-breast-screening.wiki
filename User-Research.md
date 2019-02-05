@@ -21,9 +21,33 @@ List of used *trackers*:
 
 - [LogRocket](https://logrocket.com)
 
-- [Mamotomo (Piwik)](https://matomo.org)
+- [Matomo (Piwik)](https://matomo.org)
 
 - [Heat-Map.co](http://heat-map.co)
+
+#### Matomo (Piwik)
+
+The [Matomo (Piwik)](https://matomo.org) tracker has a full range of features that allow us to evaluate the entire clinician-journey of everyone who visits our platform. There is no other tool that offers such a complete range of features like this. We can connect to our [Matomo Analytics account](https://breastscreening.matomo.cloud/) to access the project [dashboard](https://breastscreening.matomo.cloud/index.php?module=CoreHome&action=index&idSite=1&period=day&date=yesterday#?idSite=1&period=day&date=yesterday&category=Dashboard_Dashboard).
+
+Username: `mimbcd.ui`
+
+All we need to do is to feed it with some data by embedding the following tracking code into our platform, right before the `</head>` tag or in a `.js` file:
+
+```
+<!-- Matomo -->
+  var _paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://breastscreening.matomo.cloud/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+<!-- End Matomo Code -->
+```
 
 ### Related Issues [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
