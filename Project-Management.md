@@ -1,10 +1,10 @@
 # Index
 
-- [Branching Model](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Project-Management#branching-model)
+- [Branching Model](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Project-Management#branching-model-)
 
-  - [Main Branches](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Project-Management#main-branches)
+  - [Main Branches](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Project-Management#main-branches-)
 
-  - [Conclusions](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Project-Management#conclusions)
+  - [Conclusions](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Project-Management#conclusions-)
 
 # Branching Model [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Project-Management#index)
 
