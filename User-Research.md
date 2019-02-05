@@ -100,7 +100,7 @@ List of User Test Evaluations resources:
 - [UTA4 for Single-Modality vs Multi-Modality:
 Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagnosis](https://www.overleaf.com/read/vrqtsrvxjqgg) (View)
 
-## Test 4: Assistant [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
+## Test 4: Assistant (CHI2019) [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_4_assistant)
 
