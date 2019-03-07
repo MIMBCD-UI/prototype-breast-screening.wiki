@@ -1,10 +1,10 @@
 # Index
 
-- [Tracking Users](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#tracking-users)
+- [Tracking Users](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#tracking-users-)
 
-  - [Related Issues](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#related-issues)
+  - [Related Issues](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#related-issues-)
 
-- [User Test Evaluations](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#user-test-evaluations)
+- [User Test Evaluations](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#user-test-evaluations-)
 
 
 # Tracking Users [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
