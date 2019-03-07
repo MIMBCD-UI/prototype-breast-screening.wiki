@@ -136,9 +136,11 @@ Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagn
 
 - [Interview Screen Recordings](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EhEy53PswVtDpGJlE9W4fxYBQxY-ItXmyrUPSplR2qk1Jw?e=OrlQAb)
 
-## Test 6: First Functional Covariates Classifier [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
+## Test 6: First Functional Co-Variables Classifier [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [Interview Screen Recordings](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EqqC2u5U4XNGoiHmjeR2WvEBASy16wmJsjPd1OVtpGkoew?e=Y5ritR)
+
+- [Co-Variables Multi-Classifier Prototype](https://github.com/mida-project/prototype-multi-classifier)
 
 ## Test 7: Multi-Modality vs Assistant (CHI2020) [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
