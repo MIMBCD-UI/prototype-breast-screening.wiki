@@ -132,9 +132,15 @@ Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagn
 
 - [Assistant Image Source](https://www.lucidchart.com/invitations/accept/571dbe62-4f13-445a-b699-2496fa445ea5) (View)
 
+- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality)
+
+- [BreastScreening Multi-Modality Assistant Prototype](https://github.com/mida-project/prototype-multi-modality-assistant) ([v1.0.1-alpha](https://github.com/mida-project/prototype-multi-modality-assistant/releases/tag/v1.0.1-alpha))
+
 ## Test 5: Multi-Classifier Prototype [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [Interview Screen Recordings](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EhEy53PswVtDpGJlE9W4fxYBQxY-ItXmyrUPSplR2qk1Jw?e=OrlQAb)
+
+- [Co-Variables Multi-Classifier Prototype](https://github.com/mida-project/prototype-multi-classifier)
 
 ## Test 6: First Functional Co-Variables Classifier [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
@@ -145,3 +151,7 @@ Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagn
 ## Test 7: Multi-Modality vs Assistant (CHI2020) [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
 - [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_7)
+
+- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality)
+
+- [BreastScreening Multi-Modality Assistant Prototype](https://github.com/mida-project/prototype-multi-modality-assistant) ([v1.2.0-alpha](https://github.com/mida-project/prototype-multi-modality-assistant/releases/tag/v1.2.0-alpha))
