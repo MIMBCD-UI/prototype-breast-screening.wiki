@@ -140,4 +140,4 @@ Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagn
 
 - [Interview Screen Recordings](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EqqC2u5U4XNGoiHmjeR2WvEBASy16wmJsjPd1OVtpGkoew?e=Y5ritR)
 
-## Test 7: Multi-Modality vs Assistant with Eye Tracking (CHI2020) [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
+## Test 7: Multi-Modality vs Assistant (CHI2020) [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
