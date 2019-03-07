@@ -107,7 +107,7 @@ List of User Test Evaluations resources:
 
 - [Single-Modality Prototype](https://github.com/MIMBCD-UI/prototype-single-modality)
 
-- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality)
+- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality) ([v1.0.1-alpha](https://github.com/MIMBCD-UI/prototype-multi-modality/releases/tag/v1.0.1-alpha))
 
 - [New Classifier System Report](https://github.com/mida-project/meeting-reports/tree/master/advisorship/report_2)
 
@@ -132,7 +132,7 @@ Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagn
 
 - [Assistant Image Source](https://www.lucidchart.com/invitations/accept/571dbe62-4f13-445a-b699-2496fa445ea5) (View)
 
-- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality)
+- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality) ([v1.0.1-alpha](https://github.com/MIMBCD-UI/prototype-multi-modality/releases/tag/v1.0.1-alpha))
 
 - [BreastScreening Multi-Modality Assistant Prototype](https://github.com/mida-project/prototype-multi-modality-assistant) ([v1.0.1-alpha](https://github.com/mida-project/prototype-multi-modality-assistant/releases/tag/v1.0.1-alpha))
 
@@ -152,6 +152,6 @@ Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagn
 
 - [Testing Guide](https://github.com/mida-project/testing-guide-breast/tree/master/samples/test_7)
 
-- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality)
+- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality) ([v1.0.1-alpha](https://github.com/MIMBCD-UI/prototype-multi-modality/releases/tag/v1.0.1-alpha))
 
 - [BreastScreening Multi-Modality Assistant Prototype](https://github.com/mida-project/prototype-multi-modality-assistant) ([v1.2.0-alpha](https://github.com/mida-project/prototype-multi-modality-assistant/releases/tag/v1.2.0-alpha))
