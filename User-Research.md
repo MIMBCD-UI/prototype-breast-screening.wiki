@@ -155,3 +155,5 @@ Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagn
 - [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality) ([v1.0.1-alpha](https://github.com/MIMBCD-UI/prototype-multi-modality/releases/tag/v1.0.1-alpha))
 
 - [BreastScreening Multi-Modality Assistant Prototype](https://github.com/mida-project/prototype-multi-modality-assistant) ([v1.2.0-alpha](https://github.com/mida-project/prototype-multi-modality-assistant/releases/tag/v1.2.0-alpha))
+
+- [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
