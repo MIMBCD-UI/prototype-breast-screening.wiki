@@ -159,3 +159,9 @@ Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagn
 - [Tobii Eye Tracker 4C Naïve Solution](https://github.com/mida-project/eye-tracker-naive)
 
 - [Meeting Advisors for Future Work and CHI2020 Introduction Presentation](https://docs.google.com/presentation/d/1AcIc-DvHzmPQVsVWu5LYdqwfC4NAPoARLS1aGlSwQXc/edit?usp=sharing) (View)
+
+- [NASA-TLX Survey](https://github.com/MIMBCD-UI/nasa-tlx)
+
+- [SUS Survey](https://github.com/MIMBCD-UI/sus)
+
+- [DOTS Survey](https://github.com/mida-project/dots)
