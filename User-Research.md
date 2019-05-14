@@ -166,4 +166,4 @@ Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagn
 
 - [DOTS Survey](https://github.com/mida-project/dots)
 
-- [Anonymous Patient ID Conversion Data Spreadsheet](https://docs.google.com/spreadsheets/d/1afV9srs525IVaHlLsJUrFuzyVBxby1wp9Q2v5Fg7UNE/edit?usp=sharing)
+- [Anonymous Patient ID Conversion Data Spreadsheet](https://docs.google.com/spreadsheets/d/1afV9srs525IVaHlLsJUrFuzyVBxby1wp9Q2v5Fg7UNE/edit?usp=sharing) (View)
