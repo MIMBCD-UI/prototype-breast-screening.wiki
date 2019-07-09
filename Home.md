@@ -1,16 +1,18 @@
 <img src="https://github.com/BreastScreening/meta/blob/master/banners/tagline_1000_250.png?raw=true" width="100%" />
 
-Welcome to the [Wiki](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki) of the [Breast Screening Prototype](https://github.com/MIMBCD-UI/prototype-breast-screening) one of the main prototypes of the [Project MIMBCD-UI](https://github.com/MIMBCD-UI). The project aims to analyze and develop interactive techniques and systems for the diagnosis of breast cancer using the support of medical imaging technologies.
+Welcome to the [Wiki](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki) of the [Breast Screening Prototype](https://github.com/MIMBCD-UI/prototype-breast-screening) one of the main prototypes of the [Project MIMBCD-UI](https://github.com/MIMBCD-UI). The project aims to analyze and develop interactive techniques and systems for the diagnosis of breast cancer using the support of medical imaging technologies. Start with the [Getting Started](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Getting-Started) page.
 
 # Index
 
-- [Getting Started](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Getting-Started)
+- [Home](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Home)
 
 - [Demos](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Demos)
 
-- [Project Management](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Project-Management)
-
 - [Deployment](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Deployment)
+
+- [Getting Started](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Getting-Started)
+
+- [Project Management](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Project-Management)
 
 - [User Research](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research)
 
