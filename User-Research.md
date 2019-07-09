@@ -1,6 +1,6 @@
 <img src="https://github.com/BreastScreening/meta/blob/master/banners/user_research_1000x250.png?raw=true" width="100%" />
 
-Our User Research (UR) focuses on understanding user behaviors, needs, and motivations through observation techniques, task analysis, and other feedback methodologies among several clinical setups.  We follow the process of understanding the impact of design on a clinician's audience. The types of user research that we are performing will depend on the type of prototype, timeline, and environment.
+Our User Research (UR) focuses on understanding user behaviors, needs, and motivations through observation techniques, task analysis, and other feedback methodologies among several clinical setups.  We follow the process of understanding the impact of design on a clinician's audience. The types of user research that we are performing will depend on the type of [prototype](https://github.com/MIMBCD-UI/meta/wiki/Prototypes), [timeline](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#user-test-evaluations-), and [environment](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Deployment).
 
 # Index
 
