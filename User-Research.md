@@ -174,4 +174,14 @@ Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagn
 
 - [Healthcare Decision Systems](https://drive.google.com/file/d/1idA4kin-b8jpicM1L-0EsbQRtCkoAmsI/view?usp=sharing) (View)
 
-- [User Results](https://docs.google.com/spreadsheets/d/1jgUcxQj5dt1ftaoc73sYkdWlrlvTvhyEeYUEifEaEik/edit?usp=sharing) (View)
+- [Non-Curated User Results](https://docs.google.com/spreadsheets/d/1jgUcxQj5dt1ftaoc73sYkdWlrlvTvhyEeYUEifEaEik/edit?usp=sharing) (View)
+
+- [Curated User Results](https://docs.google.com/spreadsheets/d/1Bnjqj8VfJWg2tw-0NZ2oYDf8C9zj5MlwxXjTDtnTL0c/edit?usp=sharing) (View)
+
+- [User Screen Recordings](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/Er5hDJw6QgFNmHP8I6KBzSMBp-AmPElaHUHutaCXu5-DNA?e=GLRfRn)
+
+- [User Eye Tracking Streams](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EkLCMMuTP7FElbsfCyafUrgBWl7A-Z6u0YcoctocD8HzLw?e=4OkILq)
+
+- [[SMMM] Q3: User Characterization Form](https://docs.google.com/forms/d/e/1FAIpQLSdlBqmAMcI0khoPpFQyPBrt7utr8ADJrVjA_azcwp2EZDIPjw/viewform?usp=sf_link)
+
+- [[SMMM] Q3: User Characterization Raw Responses](https://docs.google.com/spreadsheets/d/1MctQedR-YEB4ufLBSR-AcKFdH1iNYU7T2AaB9i5ugYc/edit?usp=sharing)
