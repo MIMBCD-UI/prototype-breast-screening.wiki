@@ -1,4 +1,4 @@
-The definition of deployment concerns the activities that make a system available for use. The present information will describe the deployment organization of this repository. More information is available on both [`deployer`](https://github.com/MIMBCD-UI/deployer) and [`env-files`](https://github.com/MIMBCD-UI/env-files) repositories.
+Deployment is the definition of all activities that make a system available for use. The present information will describe our deployment organization concerning this repository. Also important to follow, more information is available on both [`deployer`](https://github.com/MIMBCD-UI/deployer) and [`env-files`](https://github.com/MIMBCD-UI/env-files) repositories.
 
 # Index
 
