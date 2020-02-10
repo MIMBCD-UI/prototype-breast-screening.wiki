@@ -1,3 +1,5 @@
+The definition of the deployment concerns the activities that make a system available for use. The present information will describe the deployment organization of this repository. More information is available on both [`deployer`](https://github.com/MIMBCD-UI/deployer) and [`env-files`](https://github.com/MIMBCD-UI/env-files) repositories.
+
 # Index
 
 - [Deployment Servers](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/Deployment#Deployment-Servers-)
