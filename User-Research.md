@@ -75,31 +75,17 @@ List of User Test Evaluations resources:
 
 ## Test 1 (ISS2017) [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
-- [User Results Spreadsheet](https://docs.google.com/spreadsheets/d/1Bl40HBTDyVWLSAbriMrOC2cjCHujF0nWkzSeqZAOKF4/edit?usp=sharing)
-
-- [User Test Analysis (UTA)](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EhP36j981dRKlxm5TTAY13IB1XUuzSyXOrvV4-JOISgZOQ?e=ZzUlBC)
-
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-brain)
 
 ## Test 2 (Pre-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
-
-- [User Test Analysis (UTA)](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EvtclnVQZPFOpLUiVU3nvmABH4FfUHEDHFln33HbqUdOig?e=I7bZJd)
 
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_2)
 
 ## Test 3 (Post-Master Thesis) [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
 
-- [User Test Analysis (UTA)](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/EvTuVe-jyClHgNYUvCXJ1YYBUIYAKlFdjOwCDU1X5F71Kw?e=9IC0Dy)
-
-- [User Results Spreadsheet](https://docs.google.com/spreadsheets/d/1WwbvDO5Iz39Jr6H2ZzPth1o9DqhmpQz10Vtao7rvjfQ/edit?usp=sharing)
-
 - [Testing Guide](https://github.com/MIMBCD-UI/testing-guide-breast/tree/master/samples/test_3)
 
 ## Test 4: Single-Modality vs Multi-Modality [&#x2191;](https://github.com/MIMBCD-UI/prototype-breast-screening/wiki/User-Research#index)
-
-- [Single-Modality vs Multi-Modality Image Source](https://www.lucidchart.com/invitations/accept/2f648ad6-5dcf-4f66-b4b2-b417a7ef4d85) (View)
-
-- [User Test Analysis (UTA)](https://ulisboa-my.sharepoint.com/:f:/g/personal/francisco_calisto_office365_ulisboa_pt/Ek_ljuXJKxhAu8CJu2dYLFABx4cMqzmiuwRAMxp073q4Og?e=kRFUaX)
 
 - [User Results Spreadsheet](https://docs.google.com/spreadsheets/d/1CoPLONnINdBWryGs7SBRuPZA-DnQ0t_yzx3u8ym0UoI/edit?usp=sharing)
 
@@ -109,23 +95,8 @@ List of User Test Evaluations resources:
 
 - [BIRADS Survey](https://github.com/MIMBCD-UI/survey-birads/tree/master/samples/test_4) ([ResearchGate](https://www.researchgate.net/publication/325154275_In_Breast_Cancer_Diagnosis_the_BIRADS_Survey_document_is_a_simple_seven-item_breast_severity_scale_This_document_aims_to_measure_the_severity_and_findings_of_the_mammogram_screening_into_well-defined_?showFulltext=1&linkId=5afb0463458515c00b6cb793))
 
-- [Single-Modality Prototype](https://github.com/MIMBCD-UI/prototype-single-modality)
-
-- [Multi-Modality Prototype](https://github.com/MIMBCD-UI/prototype-multi-modality) ([v1.0.1-alpha](https://github.com/MIMBCD-UI/prototype-multi-modality/releases/tag/v1.0.1-alpha))
-
 - [New Classifier System Report](https://github.com/mida-project/meeting-reports/tree/master/advisorship/report_2)
-
-- [Demographic Questionnaires](https://docs.google.com/forms/d/1cGmaCGZjeLJhUl_My2wxJ7gcpm7vQRxYhds6Ys0NoSc/edit?usp=sharing) (Edit)
-
-- [BIRADS Questionnaires](https://docs.google.com/forms/d/1fjX_xz_Hii30JbyAebQ5rsOE1h6Yjdue8DiL5-OI0p0/edit?usp=sharing) (Edit)
-
-- [Consent Form 2](https://docs.google.com/document/d/1P11uCoYTTGVjq7T9ON_oicH71a9DwacX46Bca_2noXI/edit?usp=sharing) (View)
-
-- [Single-Modality vs Multi-Modality: Both Views & Assistant](https://www.lucidchart.com/invitations/accept/018e27fc-fbf7-4c4b-8411-e11989262c6f) (View)
 
 - [[Kaggle] UTA4: Single-Modality vs Multi-Modality](https://www.kaggle.com/MIMBCD-UI/uta4-sm-vs-mm-sheets)
 
 - [[Kaggle] UTA4: Single-Modality vs Multi-Modality (Nameless)](https://www.kaggle.com/MIMBCD-UI/uta4-sm-vs-mm-sheets-nameless)
-
-- [UTA4 for Single-Modality vs Multi-Modality:
-Clinician Nameless Dataset for Medical Imaging Assistance in Breast Cancer Diagnosis](https://www.overleaf.com/read/vrqtsrvxjqgg) (View)
